@@ -1,32 +1,67 @@
-<div align="center">
+# Mukkesh Rao L.N — Security Operations & Detection Engineering Profile
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Mukkesh%20Rao%20L.N&fontSize=42&fontColor=00FF9D&fontAlignY=35&desc=Aspiring%20SOC%20Analyst%20%7C%20Blue%20Team%20Enthusiast&descAlignY=55&descSize=18&animation=fadeIn" />
+> **Role Focus:** Entry-Level SOC Analyst · Blue Team Operations · Endpoint & Log Analysis  
+> **Location:** Salem, Tamil Nadu, India  
+> **Education:** B.Sc. Computer Science (2024–2027), KSR College of Arts and Science, Tiruchengode  
+> **Portfolio:** [https://soc-portfolio-ten.vercel.app/](https://soc-portfolio-ten.vercel.app/)  
+> **LinkedIn:** [https://www.linkedin.com/in/mukkesh-rao-2594a331b/](https://www.linkedin.com/in/mukkesh-rao-2594a331b/)  
+> **Contact:** [themuvaren@gmail.com](mailto:themuvaren@gmail.com) · +91 7418051269
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=00FF9D&center=true&vCenter=true&width=650&lines=Cybersecurity+Student;Aspiring+SOC+Analyst;Blue+Team+Enthusiast;Python+Developer;Linux+User" />
+---
 
-<br/>
+## Executive Summary
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00FF9D?style=for-the-badge&logo=vercel&logoColor=03070d)](https://soc-portfolio-ten.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muvaren)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mukkesh-rao-2594a331b/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:themuvaren@gmail.com)
+I am a B.Sc. Computer Science student focused on defensive cybersecurity, security operations center (SOC) workflows, log analysis, and practical Python/Linux tooling. Rather than treating alerts as isolated notifications, I approach monitoring around **context correlation, disciplined triage documentation, and repeatable containment steps**.
 
-</div>
+My background combines hands-on Linux administration, core networking fundamentals, structured event logging, and full-stack engineering exposure—allowing me to understand both how suspicious activity behaves at the host/application layer and how analysts inspect it under time pressure.
 
-<br/>
+---
 
-## About Me
+## Table of Contents
 
-```bash
-guest@soc-lab:~$ whoami
+1. [Core SOC & Defensive Capabilities](#core-soc--defensive-capabilities)
+2. [Flagship Project: AI-Powered USB Behavioral Threat Intelligence Platform](#flagship-project-ai-powered-usb-behavioral-threat-intelligence-platform)
+3. [Additional Technical & Engineering Work](#additional-technical--engineering-work)
+4. [Analyst Triage & Investigation Workflow](#analyst-triage--investigation-workflow)
+5. [Certifications, Training & Continuous Learning](#certifications-training--continuous-learning)
+6. [Operating Environment & Tooling](#operating-environment--tooling)
+7. [Repository Structure & How to Explore](#repository-structure--how-to-explore)
+8. [Contact & Availability](#contact--availability)
 
-NAME         : Mukkesh Rao L.N
-LOCATION     : Salem, Tamil Nadu, India
-DEGREE       : B.Sc. Computer Science (2024 - 2027)
-COLLEGE      : KSR College of Arts and Science, Tiruchengode
+---
 
-FOCUS        : SOC Operations | Log Analysis | Threat Detection | Linux
-TARGET_ROLES : Entry-Level SOC Analyst | Blue Team / Detection Analyst
-PORTFOLIO    : [https://soc-portfolio-ten.vercel.app/](https://soc-portfolio-ten.vercel.app/)
+## Core SOC & Defensive Capabilities
 
-guest@soc-lab:~$ _
+| Domain | Practical Scope | What I Focus On |
+| :--- | :--- | :--- |
+| **Alert Triage & Monitoring** | Tier-1 / Tier-2 readiness | Separating true anomalies from routine administrative noise, scoping affected assets, and writing clear escalation handoffs |
+| **Log & Telemetry Analysis** | Host, auth, and device events | Tracing timestamps, user sessions, and hardware attach/detach sequences to spot unauthorized or out-of-policy behavior |
+| **Incident Response Foundations** | Containment & preservation | Following structured IR stages (Preparation, Detection & Analysis, Containment, Eradication, Recovery, Lessons Learned) |
+| **Linux System Administration** | Ubuntu & CLI workflows | Inspecting services, file permissions, processes, and system logs from the command line |
+| **Networking Fundamentals** | Traffic & boundary awareness | Understanding TCP/IP, ports, DNS, routing, and common exposure vectors during investigation |
+| **Security Automation & Apps** | Python, Flask, SQLite/PostgreSQL | Building lightweight backends, log-backed dashboards, and structured records for auditability |
+
+---
+
+## Flagship Project: AI-Powered USB Behavioral Threat Intelligence Platform
+
+**Context:** Final-year academic project built around endpoint hardware visibility and behavioral anomaly tracking.
+
+### Problem Statement
+Unmonitored removable media remains a practical vector for unauthorized data transfer, policy bypasses, and rogue device staging. Basic allow/block lists often miss context—such as *when* a device connects, *which* user session is active, or whether a device exhibits unusual attachment patterns.
+
+### System Architecture & Data Flow
+
+```text
+[ USB Hardware Events ]
+          │
+          ▼
+[ Behavioral Monitor & Collector ]
+          │
+          ├──► Anomaly / Policy Evaluation
+          │
+          ▼
+[ Flask Application Layer ] ──► [ SQLite Event & Forensic Log Store ]
+          │
+          ▼
+[ SOC-Style Triage & Review Interface ]
