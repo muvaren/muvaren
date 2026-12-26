@@ -1,67 +1,41 @@
-# Mukkesh Rao L.N — Security Operations & Detection Engineering Profile
+<div align="center">
 
-> **Role Focus:** Entry-Level SOC Analyst · Blue Team Operations · Endpoint & Log Analysis  
-> **Location:** Salem, Tamil Nadu, India  
-> **Education:** B.Sc. Computer Science (2024–2027), KSR College of Arts and Science, Tiruchengode  
-> **Portfolio:** [https://soc-portfolio-ten.vercel.app/](https://soc-portfolio-ten.vercel.app/)  
-> **LinkedIn:** [https://www.linkedin.com/in/mukkesh-rao-2594a331b/](https://www.linkedin.com/in/mukkesh-rao-2594a331b/)  
-> **Contact:** [themuvaren@gmail.com](mailto:themuvaren@gmail.com) · +91 7418051269
+# Mukkesh Rao L.N
+**Aspiring SOC Analyst · Blue Team & Detection Engineering**
+
+<a href="https://soc-portfolio-ten.vercel.app/">
+  <img src="https://img.shields.io/badge/Live%20Portfolio-00b4d8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/mukkesh-rao-2594a331b/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:themuvaren@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/muvaren">
+  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+</div>
 
 ---
 
 ## Executive Summary
 
-I am a B.Sc. Computer Science student focused on defensive cybersecurity, security operations center (SOC) workflows, log analysis, and practical Python/Linux tooling. Rather than treating alerts as isolated notifications, I approach monitoring around **context correlation, disciplined triage documentation, and repeatable containment steps**.
+I am a **B.Sc. Computer Science** student at **KSR College of Arts and Science, Tiruchengode (2024–2027)** based in Salem, Tamil Nadu, focusing on **SOC operations, alert triage, log analysis, endpoint telemetry, and Python/Linux tooling**. My goal is to build practical defensive workflows where every alert is backed by context, clean timelines, and documented containment steps rather than guesswork.
 
-My background combines hands-on Linux administration, core networking fundamentals, structured event logging, and full-stack engineering exposure—allowing me to understand both how suspicious activity behaves at the host/application layer and how analysts inspect it under time pressure.
-
----
-
-## Table of Contents
-
-1. [Core SOC & Defensive Capabilities](#core-soc--defensive-capabilities)
-2. [Flagship Project: AI-Powered USB Behavioral Threat Intelligence Platform](#flagship-project-ai-powered-usb-behavioral-threat-intelligence-platform)
-3. [Additional Technical & Engineering Work](#additional-technical--engineering-work)
-4. [Analyst Triage & Investigation Workflow](#analyst-triage--investigation-workflow)
-5. [Certifications, Training & Continuous Learning](#certifications-training--continuous-learning)
-6. [Operating Environment & Tooling](#operating-environment--tooling)
-7. [Repository Structure & How to Explore](#repository-structure--how-to-explore)
-8. [Contact & Availability](#contact--availability)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Alert+Triage+%26+Incident+Response;Endpoint+%26+USB+Telemetry+Analysis;Linux+Administration+%26+Log+Correlation;Python+%2FFlask+Security+Tooling" alt="Typing SVG" />
+</p>
 
 ---
 
-## Core SOC & Defensive Capabilities
+## Flagship Architecture: AI-Powered USB Behavioral Threat Intelligence Platform
 
-| Domain | Practical Scope | What I Focus On |
-| :--- | :--- | :--- |
-| **Alert Triage & Monitoring** | Tier-1 / Tier-2 readiness | Separating true anomalies from routine administrative noise, scoping affected assets, and writing clear escalation handoffs |
-| **Log & Telemetry Analysis** | Host, auth, and device events | Tracing timestamps, user sessions, and hardware attach/detach sequences to spot unauthorized or out-of-policy behavior |
-| **Incident Response Foundations** | Containment & preservation | Following structured IR stages (Preparation, Detection & Analysis, Containment, Eradication, Recovery, Lessons Learned) |
-| **Linux System Administration** | Ubuntu & CLI workflows | Inspecting services, file permissions, processes, and system logs from the command line |
-| **Networking Fundamentals** | Traffic & boundary awareness | Understanding TCP/IP, ports, DNS, routing, and common exposure vectors during investigation |
-| **Security Automation & Apps** | Python, Flask, SQLite/PostgreSQL | Building lightweight backends, log-backed dashboards, and structured records for auditability |
-
----
-
-## Flagship Project: AI-Powered USB Behavioral Threat Intelligence Platform
-
-**Context:** Final-year academic project built around endpoint hardware visibility and behavioral anomaly tracking.
-
-### Problem Statement
-Unmonitored removable media remains a practical vector for unauthorized data transfer, policy bypasses, and rogue device staging. Basic allow/block lists often miss context—such as *when* a device connects, *which* user session is active, or whether a device exhibits unusual attachment patterns.
-
-### System Architecture & Data Flow
+Final-year project built to detect, record, and review suspicious removable-media activity on Linux/endpoint environments.
 
 ```text
-[ USB Hardware Events ]
-          │
-          ▼
-[ Behavioral Monitor & Collector ]
-          │
-          ├──► Anomaly / Policy Evaluation
-          │
-          ▼
-[ Flask Application Layer ] ──► [ SQLite Event & Forensic Log Store ]
-          │
-          ▼
-[ SOC-Style Triage & Review Interface ]
++-------------------+      +------------------------+      +-----------------------+      +---------------------+
+|  USB Attach /     | ---> | Behavioral Monitor     | ---> | Flask API & Event     | ---> | Analyst Triage &    |
+|  Detach Events    |      | (Anomaly & Policy)     |      | Store (SQLite)        |      | Audit Timeline View |
++-------------------+      +------------------------+      +-----------------------+      +---------------------+
